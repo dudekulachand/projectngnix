@@ -1,0 +1,27 @@
+
+services:
+  waterservice:
+    container_name: watercontainer
+    build: ./waterservice
+    ports:
+      - "2222:80"
+    networks:
+      - waternetwork
+    volumes:
+      - allvolume:/mywaterbackup
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          cpus: "0.25"
+          memory: 10M
+        limits:
+          cpus: "0.5"
+          memory: 1G
+
+networks:
+  waternetwork:
+    driver: bridge
+
+volumes:
+  allvolume:

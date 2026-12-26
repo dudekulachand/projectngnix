@@ -2,7 +2,7 @@
 services:
   waterservice:
     container_name: watercontainer
-    build: ./waterservice
+    build: /var/lib/jenkins/workspace/waterappserver/waterservice
     ports:
       - "2222:80"
     networks:

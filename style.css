@@ -1,0 +1,14 @@
+:root{--ink:#14233b;--bg:#eef1f4;--card:#fff;--go:#0a7d5a;--sign:#ffcc29}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{display:flex;justify-content:space-between;padding:16px 24px;background:var(--ink);color:#fff}
+nav a{color:#fff;margin-left:16px}main{max-width:760px;margin:auto;padding:24px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1}
+.route,#cars{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.route{background:var(--card);padding:20px;border-top:8px solid var(--sign)}
+label{display:block}input:not([type=checkbox],[type=radio]){width:100%;padding:10px;font:inherit;border:1px solid #9aa6b8;border-radius:4px}
+.car{background:var(--card);padding:16px;border:3px solid transparent;cursor:pointer}
+.car:has(:checked){border-color:var(--go)}.car.off{opacity:.4}
+.extras label{margin:8px 0}
+.bar{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:#fff;padding:16px;margin-top:20px}
+button{background:var(--sign);color:var(--ink);border:0;padding:12px 18px;font:600 1rem system-ui;border-radius:4px;cursor:pointer}
+#list{list-style:none;padding:0}#list li{background:var(--card);padding:16px;margin-bottom:8px}
